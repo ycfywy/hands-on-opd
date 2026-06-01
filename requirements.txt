@@ -1,0 +1,8 @@
+# 这些依赖在 /root/aigame/dannyyan/miniconda3/envs/llm 中已安装，
+# 此处记录关键版本以便复现。
+torch==2.9.1
+transformers==5.3.0
+trl==1.4.0
+peft==0.19.1
+accelerate==1.13.0
+datasets==4.8.5
